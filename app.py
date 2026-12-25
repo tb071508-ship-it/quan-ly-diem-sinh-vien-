@@ -112,4 +112,4 @@ st.pyplot(fig)
 # 9. THONG TIN NGUOI TAO
 st.divider()
 
-st.caption("Nguoi thuc hien: LAM THI THANH TUYEN")
+st.caption("Nguoi thuc hien: NGUYỄN BẢO TRÂM")
